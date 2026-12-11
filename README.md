@@ -121,4 +121,4 @@ A medical doctor and public health professional transitioning into data analytic
 
 **Certifications:** Google Data Analytics · Code First Girls (SQL & Python) · DataCamp (Python, Data Engineering, Data Science, ML) · Microsoft Power BI PL-300 *(in progress)*
 
-🔗 [LinkedIn](https://www.linkedin.com) · [GitHub](https://github.com/PrincessUmahi)
+🔗 [LinkedIn](https://www.linkedin.com/in/adaezeumahi/) · [GitHub](https://github.com/PrincessUmahi)
